@@ -1,0 +1,35 @@
+# Python
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.lib/
+lib/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Huge Model Files
+checkpoints/
+*.pth
+
+# Frontend
+web-pom/node_modules/
+web-pom/dist/
+web-pom/.DS_Store
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WebGL Parallax Occlusion Mapping</title>
+    <meta name="description" content="A high-performance WebGL Parallax Occlusion Mapping viewer using depth maps from Depth Anything V2.">
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="canvas"></canvas>
+      <div id="ui">
+        <div class="glass-panel">
+          <h1>Parallax Occlusion Viewer</h1>
+          <p>Bring your depth maps to life with POM.</p>
+          
+          <div class="process-section">
+            <button id="process-btn" class="primary-btn">Upload & Generate 3D</button>
+            <input type="file" id="file-input" hidden accept="image/*" />
+            <div id="loading" class="hidden">
+              <div class="spinner"></div>
+              <span>Processing Depth...</span>
+            </div>
+          </div>
+
+          <div class="divider"><span>OR DRAG & DROP</span></div>
+
+          <div class="drop-zone" id="image-drop">
+            <span>Drop Color Image Here</span>
+          </div>
+          
+          <div class="drop-zone" id="depth-drop">
+            <span>Drop Depth Map Here</span>
+          </div>
+
+          <div class="info">
+            <p>Tip: Use grayscale depth maps for best results.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
